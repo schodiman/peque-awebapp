@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App Local - Formulario</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.datatables.net/v/dt/dt-2.3.2/datatables.min.css" rel="stylesheet" integrity="sha384-d76uxpdVr9QyCSR9vVSYdOAZeRzNUN8A4JVqUHBVXyGxZ+oOfrZVHC/1Y58mhyNg" crossorigin="anonymous">
+</head>
+<body>
+
+    <nav class="navbar navbar-expand-lg bg-light border-bottom border-dark">
+        <div class="container-fluid">
+            <div class="collapse navbar-collapse">
+                <ul class="navbar-nav">
+                    <li class="nav-item border border-dark ms-1">
+                        <a class="nav-link text-dark" href="index.html">Inicio</a>
+                    </li>
+                    <li class="nav-item border border-dark bg-primary ms-1">
+                        <a class="nav-link text-white" href="formulario.html">Gestión Usuarios</a>
+                    </li>
+                    <li class="nav-item border border-dark ms-1">
+                        <a class="nav-link text-dark" href="#">Publicaciones</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <h1 class="text-center mb-5">Gestión Usuarios</h1>
+        
+        <form id="formUsuario" class="border border-dark p-4 shadow-sm bg-white">
+            
+            <div class="row mb-3">
+                <div class="col-md-4">
+                    <label for="nombre" class="form-label">Nombre</label>
+                    <input type="text" class="form-control border-dark" id="nombre">
+                    <div class="invalid-feedback">Debe ingresar un nombre.</div>
+                </div>
+                <div class="col-md-4">
+                    <label for="usuario" class="form-label">Usuario</label>
+                    <input type="text" class="form-control border-dark" id="usuario">
+                    <div class="invalid-feedback">Debe ingresar un usuario.</div>
+                </div>
+                <div class="col-md-4">
+                    <label for="fecha" class="form-label">Fecha Ingreso</label>
+                    <input type="date" class="form-control border-dark" id="fecha">
+                    <div class="invalid-feedback">Formato de fecha inválido.</div>
+                </div>
+            </div>
+
+            <div class="row mb-4">
+                <div class="col-md-6">
+                    <label for="email" class="form-label">Email</label>
+                    <input type="email" class="form-control border-dark" id="email">
+                    <div class="invalid-feedback">Formato de correo inválido (ej: usuario@servidor.com).</div>
+                </div>
+                <div class="col-md-6">
+                    <label for="sitioWeb" class="form-label">Sitio Web</label>
+                    <input type="url" class="form-control border-dark" id="sitioWeb">
+                    <div class="invalid-feedback">Formato de URL inválido.</div>
+                </div>
+            </div>
+
+            <div class="d-flex justify-content-end gap-2 mt-4">
+                <button type="button" id="btnGuardar" class="btn btn-light border-dark fw-bold shadow-sm">Guardar</button>
+                <button type="button" id="btnCancelar" class="btn btn-light border-dark fw-bold shadow-sm">Cancelar</button>
+            </div>
+        </form>
+    </div>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://cdn.datatables.net/v/dt/dt-2.3.2/datatables.min.js" integrity="sha384-JRUjeYWWUGO171YFugrU0ksSC6CaWnl4XzwP6mNjnnDh4hfFGRyYbEXwryGwLsEp" crossorigin="anonymous"></script>
+    <script src="app.js"></script>
+</body>
+</html>
